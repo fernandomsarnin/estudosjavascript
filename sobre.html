@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre - Fernando Moreno</title>
+
+  <!-- Link para o CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ======== CABEÇALHO ======== -->
+  <header class="header-sobre">
+    <h1 class="titulo-principal">Sobre mim</h1>
+
+    <nav class="menu-sobre">
+      <ul class="lista-menu">
+        <li><a href="index.html" class="link-voltar">Página Inicial</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======== CONTEÚDO PRINCIPAL ======== -->
+  <main id="conteudo-sobre">
+    <section id="apresentacao" class="secao-sobre">
+      <h2 class="subtitulo">Quem sou eu</h2>
+      <p class="texto-sobre">
+        Meu nome é <strong>Fernando Moreno</strong>, sou casado e pai de dois filhos. 
+        Moro há oito anos em <strong>São Caetano do Sul – SP</strong>, cidade que se tornou o meu lar e onde construí minha vida familiar e profissional. 
+        Trabalho na empresa <strong>Paris Dance</strong>, atuando na área financeira, e estou em processo de transição de carreira para a área de <strong>tecnologia</strong>.
+      </p>
+      <p class="texto-sobre">
+        Tenho grande interesse pela <strong>análise de dados</strong> e pelo <strong>desenvolvimento web</strong>, 
+        e estou aberto a oportunidades em ambas as áreas. Meu foco é crescer profissionalmente e aplicar o que venho aprendendo na faculdade de 
+        <em>Análise e Desenvolvimento de Sistemas</em>, desenvolvendo soluções práticas e criativas.
+      </p>
+    </section>
+
+    <section id="hobbies" class="secao-sobre">
+      <h2 class="subtitulo">Meus hobbies</h2>
+      <ul class="lista-hobbies">
+        <li>🎮 Jogar no PC</li>
+        <li>🎵 Ouvir música</li>
+        <li>💪 Praticar atividades físicas</li>
+        <li>📚 Estudar programação e novas tecnologias</li>
+      </ul>
+    </section>
+
+    <!-- Link de volta à página inicial -->
+    <div class="voltar-inicio">
+      <a href="index.html" class="botao-voltar">⬅ Voltar à Página Inicial</a>
+    </div>
+  </main>
+
+  <!-- ======== RODAPÉ ======== -->
+  <footer class="rodape-sobre">
+    <p>&copy; <span id="ano"></span> Fernando Moreno — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

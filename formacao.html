@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formação - Fernando Moreno</title>
+
+  <!-- Link para o arquivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ======== CABEÇALHO ======== -->
+  <header class="header-formacao">
+    <h1 class="titulo-principal">Formação</h1>
+
+    <!-- Menu de navegação -->
+    <nav class="menu-formacao">
+      <ul class="lista-menu">
+        <li><a href="index.html" class="link-voltar">Página Inicial</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======== CONTEÚDO PRINCIPAL ======== -->
+  <main id="conteudo-formacao">
+    <!-- Seção Formação Acadêmica -->
+    <section id="formacao-academica" class="secao-formacao">
+      <h2 class="subtitulo">Formação Acadêmica</h2>
+      <p class="texto-formacao">
+        Atualmente, estou cursando <strong>Tecnologia em Banco de Dados</strong>, 
+        com foco em fundamentos de programação, banco de dados e desenvolvimento web.  
+        Essa graduação tem sido essencial para fortalecer minha base técnica e ampliar 
+        minhas oportunidades na área de tecnologia.
+      </p>
+    </section>
+
+    <!-- Seção Cursos Complementares -->
+<section id="cursos" class="secao-formacao">
+  <h2 class="subtitulo">Cursos Complementares</h2>
+  <ul class="lista-cursos">
+    <li><strong>Lógica de Programação</strong> — fundamentos de algoritmos e estruturas de decisão.</li>
+    <li><strong>Banco de Dados MySQL</strong> — criação e manipulação de tabelas e consultas SQL.</li>
+    <li><strong>HTML5 e CSS3</strong> — estruturação e estilização de páginas web.</li>
+    <li><strong>JavaScript Básico</strong> — interatividade e manipulação de elementos no navegador.</li>
+    <li><strong>Python Básico:</strong> com foco em Análise de Dados.</li>
+    <li><strong>Conhecimentos adicionais:</strong> Excel e Power BI.</li>
+  </ul>
+</section>
+
+    <!-- Seção Idiomas -->
+    <section id="idiomas" class="secao-formacao">
+      <h2 class="subtitulo">Idiomas</h2>
+      <ul class="lista-idiomas">
+        <li><strong>Português:</strong> Nativo</li>
+        <li><strong>Inglês:</strong> Intermediário</li>
+      </ul>
+    </section>
+
+    <!-- Link de volta à página inicial -->
+    <div class="voltar-inicio">
+      <a href="index.html" class="botao-voltar">⬅ Voltar à Página Inicial</a>
+    </div>
+  </main>
+
+  <!-- ======== RODAPÉ ======== -->
+  <footer class="rodape-formacao">
+    <p>&copy; <span id="ano"></span> Fernando Moreno — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Script opcional para atualizar o ano -->
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
